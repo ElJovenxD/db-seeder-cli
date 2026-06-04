@@ -1,0 +1,12 @@
+# Dependencias
+node_modules/
+
+# Archivos de entorno (por si llegas a guardar contraseñas aquí después)
+.env
+
+# Archivos de compilación de TypeScript (si decides compilarlo a JS puro en el futuro)
+dist/
+build/
+
+# Logs de npm
+npm-debug.log*
